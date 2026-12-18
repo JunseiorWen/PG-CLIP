@@ -5,6 +5,9 @@ Code for papaer *PG-CLIP: Zero-Shot Anomaly Detection via Progressively-Guided C
 
 ![framework](asset/framework.png)
 
+## Getting Started
+<h3>Installation</h3>
+
 ## Results
 <h3>The visulization of the results</h3>
 
