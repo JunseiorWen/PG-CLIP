@@ -13,7 +13,9 @@ Code for papaer *PG-CLIP: Zero-Shot Anomaly Detection via Progressively-Guided C
 git clone https://github.com/JunseiorWen/PG-CLIP.git
 cd PG-CLIP
 conda create -n pgclip python=3.11 -y
-
+conda activate pgclip
+pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+pip install -r requirements.txt 
 ```
 
 
