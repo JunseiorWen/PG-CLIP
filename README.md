@@ -35,6 +35,13 @@ CUDA_VISIBLE_DEVICES=0 nohup python train.py --save_fig False --training_data vi
 
 <h3>Test</h3>
 
+```bash
+#without GroundingDINO
+CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_path --save_fig False --ifdino False --testing_data $dataset
+
+#use GroundingDINO
+CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_path --save_fig False --ifdino True --grounded_checkpoint $dino_weight --testing_data $dataset
+```
 
 
 ## Results
