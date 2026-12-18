@@ -12,6 +12,8 @@ Code for papaer *PG-CLIP: Zero-Shot Anomaly Detection via Progressively-Guided C
 ```bash
 git clone https://github.com/JunseiorWen/PG-CLIP.git
 cd PG-CLIP
+conda create -n pgclip python=3.11 -y
+
 ```
 
 
