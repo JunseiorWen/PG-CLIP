@@ -15,7 +15,9 @@ cd PG-CLIP
 conda create -n pgclip python=3.11 -y
 conda activate pgclip
 pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121
-pip install -r requirements.txt 
+pip install -r requirements.txt
+cd method/GroundingDINO
+pip install -e . 
 ```
 
 
