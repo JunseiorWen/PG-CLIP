@@ -43,6 +43,8 @@ CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_p
 CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_path --save_fig False --ifdino True --grounded_checkpoint $dino_weight --testing_data $dataset
 ```
 
+<h3>Weights</h3>
+
 The GroundingDINO model can be found at the link: [BaiduDrive](https://pan.baidu.com/s/1iu6oEfSQySmg9uesMVA9rg?pwd=34n1)
 
 
@@ -59,4 +61,6 @@ The GroundingDINO model can be found at the link: [BaiduDrive](https://pan.baidu
 
 ![metric2](asset/metric2.png)
 
+
+The full source code will be made publicly available after acceptance
 
