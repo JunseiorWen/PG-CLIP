@@ -43,6 +43,8 @@ CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_p
 CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_path --save_fig False --ifdino True --grounded_checkpoint $dino_weight --testing_data $dataset
 ```
 
+The GroundingDINO model can be found at the link:
+
 
 ## Results
 <h3>The visulization of the results</h3>
