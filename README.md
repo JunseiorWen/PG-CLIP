@@ -23,12 +23,17 @@ pip install -e .
 <h3>2.Datasets</h3>
 
 <h3>3.Training & Evaluation</h3>
+<h3>Train</h3>
 
 ```bash
-# training
+# pre-trained on MVtec and colondb
+CUDA_VISIBLE_DEVICES=0 nohup python train.py --save_fig False --training_data mvtec colondb --testing_data visa > log/train.log 2>&1 &
 
-# evaluation
+# pre-trained on Visa and Clinicdb
+CUDA_VISIBLE_DEVICES=0 nohup python train.py --save_fig False --training_data visa clinicdb --testing_data mvtec > log/train2.log 2>&1 &
 ```
+
+<h3>Test</h3>
 
 
 
