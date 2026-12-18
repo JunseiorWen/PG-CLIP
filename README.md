@@ -10,7 +10,7 @@ Code for papaer *PG-CLIP: Zero-Shot Anomaly Detection via Progressively-Guided C
 <h3>1.Installation</h3>
 
 ```bash
-git clone https://github.com/JunseiorWen/PG-CLIP.git
+git clone [https://github.com/JunseiorWen/PG-CLIP.git](https://github.com/JunseiorWen/PG-CLIP.git)
 ```
 
 
