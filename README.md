@@ -22,6 +22,14 @@ pip install -e .
 
 <h3>2.Datasets</h3>
 
+<h3>3.Training & Evaluation</h3>
+
+```bash
+# training
+
+# evaluation
+```
+
 
 
 ## Results
