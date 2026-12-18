@@ -22,7 +22,10 @@ pip install -e .
 
 <h3>2.Datasets</h3>
 
+Our experiments are performed on six industrial defect detection datasets (MVTec AD, VisA, BTAD, MPDD, DAGM, DTD-Synthetic) and seven medical anomaly detection datasets (Br35H, BrainMRI, HeadCT, ColonDB, ClinicDB, ISIC, TN3K). Access to these datasets is provided in the Dataset Preparation section of [AdaCLIP](https://github.com/caoyunkang/AdaCLIP). We will organize the detailed acquisition information for each dataset upon formal acceptance of this paper.
+
 <h3>3.Training & Evaluation</h3>
+
 <h3>Train</h3>
 
 ```bash
