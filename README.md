@@ -44,6 +44,7 @@ CUDA_VISIBLE_DEVICES=0 python test.py --testing_model dataset --ckt_path $save_p
 ```
 
 <h3>Weights</h3>
+
 Two testable checkpoints of PG-CLIP are available at the link below: [BaiduDrive](https://pan.baidu.com/s/1jS25m_451598I_UOi-Uuug?pwd=e8ux)
 
 
